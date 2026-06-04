@@ -74,6 +74,5 @@ Full-Stack Developer and Cybersecurity student who builds end-to-end systems —
 
 <p>
   <a href="https://www.linkedin.com/in/ebrahim-cyber-bh"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>&nbsp;
-  <a href="https://www.ebrahim-alnasser.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white"/></a>&nbsp;
   <a href="mailto:alnasser.ebra@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
 </p>
